@@ -39,7 +39,11 @@ export default function App() {
   }
 
   return (
-    <main style={{ maxWidth: 560, margin: '48px auto', fontFamily: 'system-ui, sans-serif', padding: '0 16px' }}>
+    <>
+      <div style={{ backgroundColor: '#6a1b9a', color: '#fff', fontWeight: 'bold', textAlign: 'center', padding: '12px 16px', fontFamily: 'system-ui, sans-serif' }}>
+        Updated live from our call
+      </div>
+      <main style={{ maxWidth: 560, margin: '48px auto', fontFamily: 'system-ui, sans-serif', padding: '0 16px' }}>
       <h1 style={{ fontSize: 24 }}>Demo Notes</h1>
       <p style={{ color: '#666', fontSize: 14 }}>
         Deployed end to end by the aikaara factory — this page (DO static site) → API ({API || 'not connected'}) →
@@ -65,6 +69,7 @@ export default function App() {
           </li>
         ))}
       </ul>
-    </main>
+      </main>
+    </>
   )
 }
